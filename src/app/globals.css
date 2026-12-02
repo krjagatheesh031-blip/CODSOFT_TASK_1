@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 98%; /* #F8FAFC */
+    --foreground: 224 58% 21%; /* #172554 Deep Navy */
+    --card: 0 0% 100%;
+    --card-foreground: 224 58% 21%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 58% 21%;
+    --primary: 245 58% 51%; /* #4338CA Primary Indigo */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 226 100% 97%; /* #EEF2FF Soft Lavender */
+    --secondary-foreground: 245 58% 51%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%; /* #64748B */
+    --accent: 170 84% 90%; /* #CCFBF1 Mint */
+    --accent-foreground: 175 84% 32%; /* #0D9488 Secondary Teal */
+    --destructive: 0 72% 51%; /* #DC2626 */
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 32% 91%;
+    --input: 214 32% 89%;
+    --ring: 245 58% 51%;
+    --radius: 0.75rem;
+
+    /* LMS Design Tokens */
+    --lms-indigo: #4338CA;
+    --lms-navy: #172554;
+    --lms-teal: #0D9488;
+    --lms-bg: #F8FAFC;
+    --lms-lavender: #EEF2FF;
+    --lms-mint: #CCFBF1;
+    --lms-text-secondary: #64748B;
+    --lms-text-muted: #94A3B8;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-[#F8FAFC] text-[#172554] antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(220 15% 82%);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(220 15% 70%);
+}
